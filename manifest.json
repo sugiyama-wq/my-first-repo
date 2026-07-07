@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "URL QRコード",
+  "version": "1.0.0",
+  "description": "現在開いているタブのURLをQRコードにしてポップアップ表示します。",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "このページのURLをQR化"
+  },
+  "permissions": ["activeTab"],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
